@@ -1,0 +1,28 @@
+{
+  "name": "revolt-rev-ai",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@google/genai": "^0.14.0",
+    "@lit/context": "^1.1.5",
+    "lit": "^3.3.0",
+    "three": "^0.176.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-basic-ssl": "^2.1.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.3.5"
+  },
+  "description": "This contains everything you need to run your app locally.",
+  "main": "vite.config.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

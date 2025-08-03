@@ -1,0 +1,34 @@
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+header {
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+  z-index: 100;
+  position: relative;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+header h1 span {
+  color: #ef4444; /* Revolt Red */
+  font-weight: 700;
+}
